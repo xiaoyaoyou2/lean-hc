@@ -1,0 +1,1 @@
+def SECRET : String := "lean_default"
